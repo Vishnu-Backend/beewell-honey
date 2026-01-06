@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beewell Honey - Pure, Natural & Healthy Living</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <span>Beewell Honey</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="menu-overlay" id="menuOverlay" onclick="toggleMenu()"></div>
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <div class="mobile-menu-logo">
+                    <div class="logo-icon"></div>
+                    <span>Beewell Honey</span>
+                </div>
+            </div>
+            <ul class="mobile-nav-links">
+                <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+                <li><a href="#about" onclick="toggleMenu()">About Us</a></li>
+                <li><a href="#products" onclick="toggleMenu()">Products</a></li>
+                <li><a href="#benefits" onclick="toggleMenu()">Benefits</a></li>
+                <li><a href="#testimonials" onclick="toggleMenu()">Testimonials</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <!-- Slide 1: Brand Introduction -->
+            <div class="hero-slide hero-slide-1 active">
+                <div class="hero-content">
+                    <div class="hero-badge">🍯 Pure. Natural. Trusted Honey</div>
+                    <h1>Nature's Golden Gift for a Healthier Life</h1>
+                    <p class="tagline">100% raw honey sourced directly from farmers. Unprocessed, unpasteurized, and packed with natural goodness.</p>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/919952200418" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Shop Now</a>
+                        <a href="#products" class="btn btn-secondary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Quality & Process -->
+            <div class="hero-slide hero-slide-2">
+                <div class="hero-content">
+                    <h1>Authentic Quality You Can Trust</h1>
+                    <p class="tagline">Our commitment to purity and excellence in every jar</p>
+                    <div class="trust-icons-grid">
+                        <div class="trust-icon-item">
+                            <div class="trust-icon-badge">🌿</div>
+                            <h3>Organic</h3>
+                            <p>Certified organic sourcing</p>
+                        </div>
+                        <div class="trust-icon-item">
+                            <div class="trust-icon-badge">🚫</div>
+                            <h3>No Chemicals</h3>
+                            <p>100% chemical-free</p>
+                        </div>
+                        <div class="trust-icon-item">
+                            <div class="trust-icon-badge">🔬</div>
+                            <h3>Lab Tested</h3>
+                            <p>Quality assured & verified</p>
+                        </div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#about" class="btn btn-primary">Know Our Process</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Customer Trust -->
+            <div class="hero-slide hero-slide-3">
+                <div class="hero-content">
+                    <h1>Trusted by 1,500+ Happy Customers</h1>
+                    <p class="tagline">Join thousands of satisfied customers who choose Beewell Honey for their daily wellness</p>
+                    <div class="trust-stats-inline">
+                        <div class="trust-stat-item">
+                            <div class="trust-stat-number">1,500+</div>
+                            <div class="trust-stat-label">Happy Customers</div>
+                        </div>
+                        <div class="trust-stat-item">
+                            <div class="trust-stat-number">4.9/5</div>
+                            <div class="trust-stat-label">Average Rating</div>
+                        </div>
+                        <div class="trust-stat-item">
+                            <div class="trust-stat-number">98%</div>
+                            <div class="trust-stat-label">Repeat Orders</div>
+                        </div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#testimonials" class="btn btn-primary">Read Reviews</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Product Variety & Benefits -->
+            <div class="hero-slide hero-slide-4">
+                <div class="hero-content">
+                    <h1>Premium Honey Collection</h1>
+                    <p class="tagline">Discover our range of pure, natural honey varieties</p>
+                    <div class="benefits-grid-inline">
+                        <div class="benefit-item-inline">
+                            <div class="benefit-icon-inline">⚡</div>
+                            <h3>Energy Boost</h3>
+                        </div>
+                        <div class="benefit-item-inline">
+                            <div class="benefit-icon-inline">🛡️</div>
+                            <h3>Immunity Support</h3>
+                        </div>
+                        <div class="benefit-item-inline">
+                            <div class="benefit-icon-inline">🍯</div>
+                            <h3>Natural Sweetness</h3>
+                        </div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#products" class="btn btn-primary">Explore Products</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Offer & Urgency -->
+            <div class="hero-slide hero-slide-5">
+                <div class="hero-content">
+                    <div class="urgency-badge">🔥 Limited Stock Available</div>
+                    <h1>Fast Delivery Across India</h1>
+                    <p class="tagline">Order now and get your pure honey delivered to your doorstep</p>
+                    <div class="offer-features">
+                        <div class="offer-feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Fast Delivery (24-48 hrs)</span>
+                        </div>
+                        <div class="offer-feature">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>COD Available</span>
+                        </div>
+                        <div class="offer-feature">
+                            <i class="fas fa-truck"></i>
+                            <span>Free Shipping Above ₹1000</span>
+                        </div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/919952200418" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Order Today</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <button class="hero-slider-btn hero-slider-prev" onclick="changeSlide(-1)" aria-label="Previous slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="hero-slider-btn hero-slider-next" onclick="changeSlide(1)" aria-label="Next slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="changeSlide(0)" aria-label="Slide 1"></span>
+            <span class="dot" onclick="changeSlide(1)" aria-label="Slide 2"></span>
+            <span class="dot" onclick="changeSlide(2)" aria-label="Slide 3"></span>
+            <span class="dot" onclick="changeSlide(3)" aria-label="Slide 4"></span>
+            <span class="dot" onclick="changeSlide(4)" aria-label="Slide 5"></span>
+        </div>
+    </section>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <!-- Premium Trust Section -->
+    <section class="trust-section">
+        <div class="trust-container">
+            <div class="trust-card">
+                <div class="trust-main-content">
+                    <div class="trust-counter-large">
+                        <span class="trust-number-large" id="trustCounter">1,500</span>
+                        <span class="trust-plus">+</span>
+                    </div>
+                    <h2 class="trust-title-main">Happy Customers Across India</h2>
+                    <div class="trust-rating">
+                        <div class="stars-large">⭐⭐⭐⭐⭐</div>
+                        <span class="rating-text">Rated <strong>4.9/5</strong> by our customers</span>
+                    </div>
+                    <div class="customer-avatars">
+                        <div class="avatar avatar-1">PS</div>
+                        <div class="avatar avatar-2">RP</div>
+                        <div class="avatar avatar-3">AM</div>
+                        <div class="avatar avatar-4">VS</div>
+                        <div class="avatar avatar-5">MR</div>
+                        <div class="avatar avatar-more">+1,495</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2 class="section-title">Our Premium Honey Collection</h2>
+        <p class="section-subtitle">Pure, Raw & Unprocessed Honey Direct from Nature</p>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="product-icon">🌺</span>
+                <h3 class="product-name">Multifloral Honey</h3>
+                <p class="product-desc">Rich blend from multiple flower sources, packed with antioxidants and natural enzymes</p>
+                <div class="product-price">₹600/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🌺', 'Multifloral Honey', '₹600/kg', 'Rich blend from multiple flower sources, packed with antioxidants and natural enzymes', ['Rich in antioxidants', 'Boosts immunity', 'Aids digestion', 'Natural energy source', 'Supports overall wellness'], 'https://wa.me/919952200418?text=I want to order Multifloral Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Multifloral Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">🥥</span>
+                <h3 class="product-name">Coconut Honey</h3>
+                <p class="product-desc">Unique honey from coconut blossoms with subtle tropical sweetness</p>
+                <div class="product-price">₹600/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🥥', 'Coconut Honey', '₹600/kg', 'Unique honey from coconut blossoms with subtle tropical sweetness', ['Tropical flavor profile', 'Supports metabolism', 'Natural sweetness', 'Rich in minerals', 'Enhances skin health'], 'https://wa.me/919952200418?text=I want to order Coconut Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Coconut Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">⛰️</span>
+                <h3 class="product-name">Hill Honey</h3>
+                <p class="product-desc">Premium honey from pristine hill regions, naturally pure and mineral-rich</p>
+                <div class="product-price">₹800/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('⛰️', 'Hill Honey', '₹800/kg', 'Premium honey from pristine hill regions, naturally pure and mineral-rich', ['Naturally pure', 'High mineral content', 'Premium quality', 'Aids healing', 'Boosts energy levels'], 'https://wa.me/919952200418?text=I want to order Hill Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Hill Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">🌲</span>
+                <h3 class="product-name">Forest Honey</h3>
+                <p class="product-desc">Wild honey from dense forests, rich in medicinal properties</p>
+                <div class="product-price">₹800/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🌲', 'Forest Honey', '₹800/kg', 'Wild honey from dense forests, rich in medicinal properties', ['Rich medicinal properties', 'Powerful antioxidants', 'Supports immune system', 'Enhances vitality', 'Natural wellness booster'], 'https://wa.me/919952200418?text=I want to order Forest Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Forest Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">☕</span>
+                <h3 class="product-name">Coffee Honey</h3>
+                <p class="product-desc">Aromatic honey from coffee plantations with unique flavor profile</p>
+                <div class="product-price">₹800/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('☕', 'Coffee Honey', '₹800/kg', 'Aromatic honey from coffee plantations with unique flavor profile', ['Unique aromatic flavor', 'Pairs with coffee', 'Boosts alertness', 'Supports metabolism', 'Delicious natural sweetener'], 'https://wa.me/919952200418?text=I want to order Coffee Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Coffee Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">🌿</span>
+                <h3 class="product-name">Drumstick Honey</h3>
+                <p class="product-desc">Medicinal honey from Moringa flowers, excellent for immunity</p>
+                <div class="product-price">₹1000/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🌿', 'Drumstick Honey', '₹1000/kg', 'Medicinal honey from Moringa flowers, excellent for immunity', ['Excellent for immunity', 'Rich in nutrients', 'Moringa flower power', 'Supports respiratory health', 'Natural immunity booster'], 'https://wa.me/919952200418?text=I want to order Drumstick Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Drumstick Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">🫐</span>
+                <h3 class="product-name">Jamun Honey</h3>
+                <p class="product-desc">Rare honey from blackberry blossoms, helps control blood sugar</p>
+                <div class="product-price">₹1000/kg</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🫐', 'Jamun Honey', '₹1000/kg', 'Rare honey from blackberry blossoms, helps control blood sugar', ['Controls blood sugar', 'Supports diabetic health', 'Rare blackberry honey', 'Regulates glucose levels', 'Medicinal properties'], 'https://wa.me/919952200418?text=I want to order Jamun Honey')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Jamun Honey" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="product-icon">🫚</span>
+                <h3 class="product-name">Honey Soaked Specials</h3>
+                <p class="product-desc">Ginger, Athi Fruit & Jackfruit soaked in pure honey - Perfect health boosters</p>
+                <div class="product-price">₹250/bottle</div>
+                <div class="product-buttons">
+                    <button class="btn btn-secondary" onclick="showBenefitsModal('🫚', 'Honey Soaked Specials', '₹250/bottle', 'Ginger, Athi Fruit & Jackfruit soaked in pure honey - Perfect health boosters', ['Ginger for digestion', 'Athi fruit benefits', 'Jackfruit wellness', 'Immune boosting', 'Ready-to-consume health shots'], 'https://wa.me/919952200418?text=I want to order Honey Soaked Products')"><i class="fas fa-info-circle"></i> View Details</button>
+                    <a href="https://wa.me/919952200418?text=I want to order Honey Soaked Products" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+        <h2 class="section-title">Health Benefits of Honey</h2>
+        <p class="section-subtitle">Nature's Medicine Cabinet in Every Spoonful</p>
+        
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <span class="benefit-icon">🛡️</span>
+                <h3 class="benefit-title">Boosts Immunity</h3>
+                <p class="benefit-desc">Rich in antioxidants and antibacterial properties that strengthen your immune system naturally</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">🔥</span>
+                <h3 class="benefit-title">Natural Energy Source</h3>
+                <p class="benefit-desc">Natural sugars provide instant energy without the crash of processed sugar</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">💚</span>
+                <h3 class="benefit-title">Improves Digestion</h3>
+                <p class="benefit-desc">Soothes digestive system, reduces inflammation, and promotes healthy gut bacteria</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">⚖️</span>
+                <h3 class="benefit-title">Weight Management</h3>
+                <p class="benefit-desc">Natural metabolism booster that helps in healthy weight management when consumed properly</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">✨</span>
+                <h3 class="benefit-title">Skin & Hair Health</h3>
+                <p class="benefit-desc">Natural moisturizer with antimicrobial properties for glowing skin and healthy hair</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">🩸</span>
+                <h3 class="benefit-title">Blood Sugar Control</h3>
+                <p class="benefit-desc">Jamun honey specifically helps manage blood sugar levels naturally</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">❤️</span>
+                <h3 class="benefit-title">Heart Health</h3>
+                <p class="benefit-desc">Reduces cholesterol levels and promotes cardiovascular health</p>
+            </div>
+
+            <div class="benefit-card">
+                <span class="benefit-icon">🍃</span>
+                <h3 class="benefit-title">Natural Alternative</h3>
+                <p class="benefit-desc">Healthy replacement for refined sugar with added nutritional benefits</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Beewell Honey</h2>
+        <p class="section-subtitle">Our Commitment to Purity & Quality</p>
+        
+        <div class="about-content">
+            <div class="about-left">
+                <div class="about-image">🍯</div>
+                
+                <!-- CEO Card Integrated -->
+                <div class="ceo-card">
+                    <div class="ceo-image">👨‍💼</div>
+                    <div class="ceo-info">
+                        <h3>Rajesh Kumar</h3>
+                        <p class="ceo-title">Founder & CEO, Beewell Honey</p>
+                        <p>"Our vision is to make pure, unprocessed honey accessible to every household in India. We deliver health, wellness, and support to our farming communities."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-text">
+                <h3>Our Mission</h3>
+                <p>At Beewell Honey, we believe in bringing the purest form of nature's sweetness directly to your table. Our mission is to provide 100% raw, unprocessed, and natural honey that preserves all the natural enzymes, vitamins, and minerals that make honey a superfood.</p>
+                
+                <p>We work directly with ethical beekeepers and local farming communities across India, ensuring that every drop of honey is harvested sustainably without harming the bees or the environment. Our honey is never heated, filtered, or processed, maintaining its natural goodness.</p>
+                
+                <h3 style="margin-top: 2rem;">Why Choose Us?</h3>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>100% Pure & Raw</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>No Processing</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>Lab Tested Quality</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>Direct from Farms</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>Ethical Sourcing</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✅</span>
+                        <span>Supports Farmers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real Reviews from Real People</p>
+        
+        <div class="testimonial-slider">
+            <button class="slider-btn prev" onclick="moveTestimonials(-1)">‹</button>
+            <div class="testimonial-track" id="testimonialTrack">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best quality honey I've ever purchased! You can taste the purity in every spoonful. The forest honey has become a staple in our household. Highly recommend Beewell Honey!"</p>
+                    <p class="testimonial-author">Priya Sharma</p>
+                    <p class="testimonial-location">Mumbai, Maharashtra</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"I've been diabetic for 5 years, and the Jamun honey has been a game-changer for me. My sugar levels are more stable now. Thank you for this wonderful product!"</p>
+                    <p class="testimonial-author">Rajesh Patel</p>
+                    <p class="testimonial-location">Ahmedabad, Gujarat</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Direct from farm to my table. No middlemen, no processing, just pure honey. The soaked ginger in honey is perfect for my morning tea!"</p>
+                    <p class="testimonial-author">Anjali Menon</p>
+                    <p class="testimonial-location">Kochi, Kerala</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Been ordering from Beewell for over a year now. The consistency in quality is remarkable. The drumstick honey has really boosted my immunity. Worth every rupee!"</p>
+                    <p class="testimonial-author">Vikram Singh</p>
+                    <p class="testimonial-location">Delhi, NCR</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Amazing service and product quality! The hill honey is absolutely delicious. Delivery was quick and packaging was perfect. Will definitely order again!"</p>
+                    <p class="testimonial-author">Meera Reddy</p>
+                    <p class="testimonial-location">Hyderabad, Telangana</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Pure and natural honey that you can trust. My whole family loves the coconut honey. Great for health and tastes amazing too!"</p>
+                    <p class="testimonial-author">Arjun Das</p>
+                    <p class="testimonial-location">Kolkata, West Bengal</p>
+                </div>
+            </div>
+            <button class="slider-btn next" onclick="moveTestimonials(1)">›</button>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">We're Here to Serve You</p>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <div class="contact-details">
+                        <h4>Call Us</h4>
+                        <a href="tel:9952200418">9952200418</a>
+                        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Mon - Sat: 9:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div class="contact-details">
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/919952200418">+91 9952200418</a>
+                        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">Quick Order & Support</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <a href="mailto:info@beewellhoney.com">info@beewellhoney.com</a>
+                        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">For Bulk Orders & Queries</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-details">
+                        <h4>Location</h4>
+                        <p>Chidambaram, Tamil Nadu<br>PIN: 608002, India</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 1rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--dark-brown);">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/bewell_honey" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/beewellhoney" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="https://wa.me/919952200418" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://twitter.com/beewellhoney" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62595.77566936!2d79.66034697335028!3d11.399353887784986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a549cfa02d91ba3%3A0xcd6bc3e6a6f6cef!2sChidambaram%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo-icon"></div>
+                    <span>Beewell Honey</span>
+                </div>
+                <p style="color: #ccc; margin-top: 1rem; line-height: 1.8;">Pure, Natural & Healthy Living. Bringing you the finest raw honey directly from nature to your home. 100% authentic and unprocessed.</p>
+                <div class="social-links" style="margin-top: 1.5rem;">
+                    <a href="https://www.instagram.com/bewell_honey" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com/beewellhoney" target="_blank" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/919952200418" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:9952200418" class="social-link"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Our Products</h4>
+                <ul class="footer-links">
+                    <li><a href="#products">Multifloral Honey</a></li>
+                    <li><a href="#products">Forest Honey</a></li>
+                    <li><a href="#products">Hill Honey</a></li>
+                    <li><a href="#products">Jamun Honey</a></li>
+                    <li><a href="#products">Special Combos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="footer-links">
+                    <li style="color: #ccc;"><i class="fas fa-phone"></i> 9952200418</li>
+                    <li style="color: #ccc;"><i class="fas fa-envelope"></i> info@beewellhoney.com</li>
+                    <li style="color: #ccc;"><i class="fas fa-map-marker-alt"></i> Chidambaram, Tamil Nadu - 608002</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Beewell Honey. All Rights Reserved.</p>
+            <p style="margin-top: 0.5rem;">Made with ❤️ for Healthy India</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Product Benefits Modal -->
+    <div class="modal" id="benefitsModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBenefitsModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <span class="modal-product-icon" id="modalProductIcon"></span>
+                <h2 id="modalProductName"></h2>
+                <p class="modal-product-price" id="modalProductPrice"></p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-description">
+                    <h3>About This Honey</h3>
+                    <p id="modalProductDesc"></p>
+                </div>
+                <div class="modal-benefits">
+                    <h3>Key Benefits</h3>
+                    <ul id="modalBenefitsList"></ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" id="modalBuyBtn" class="btn btn-primary" target="_blank">
+                    <i class="fas fa-shopping-cart"></i> Buy Now
+                </a>
+                <button class="btn btn-secondary" onclick="closeBenefitsModal()">
+                    <i class="fas fa-times-circle"></i> Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919952200418" class="floating-whatsapp" title="Order on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Order Now</span>
+    </a>
+    
+    <script src="script.js"></script>
+</body>
+</html>
